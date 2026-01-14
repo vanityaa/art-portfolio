@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <!-- Uncomment when you add a logo -->
+    <!-- <img class="brand-logo" src="logo.png" alt="Logo"> -->
+    <span class="brand-name">YOUR NAME</span>
+  </div>
+
+  <nav class="nav">
+    <a href="portfolio.html">Portfolio</a>
+    <a href="characters.html">Characters</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="nav-right">
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<nav id="mobile-menu" class="mobile-menu">
+  <a href="portfolio.html">Portfolio</a>
+  <a href="characters.html">Characters</a>
+  <a href="about.html">About</a>
+</nav>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="hero-left">
+      <h1 class="roles">
+        <span>Illustrator</span>
+        <span>Character Designer</span>
+        <span>World Builder</span>
+      </h1>
+
+      <div class="stamp">SKETCHBOOK</div>
+
+      <p class="sub">
+        Digital illustration and character design focused on expressive visuals and storytelling.
+      </p>
+
+      <div class="cta-row">
+        <a class="cta primary" href="characters.html">View Characters</a>
+        <a class="cta ghost" href="portfolio.html">View Portfolio</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <img class="hero-img" src="hero.jpg" alt="Featured illustration" />
+
+
+      <div class="dossier-tag">
+        <span class="tag-title">CHAR-01</span>
+        <span class="tag-meta">STATUS: IN DEVELOPMENT</span>
+      </div>
+    </div>
+  </section>
+  <div class="nav-hint">
+    <span class="nav-hint-label">START HERE</span>
+    <span class="nav-hint-text">Explore characters or selected work below</span>
+  </div>
+
+
+  <section class="tiles">
+    <h2 class="tiles-title">Explore</h2>
+
+    <div class="tiles-grid">
+      <a class="tile v1" href="characters.html">
+        <h3>Characters</h3>
+        <p>Designs, iterations, silhouettes.</p>
+        <span class="tile-arrow">→</span>
+      </a>
+
+      <a class="tile v2" href="portfolio.html">
+        <h3>Portfolio</h3>
+        <p>Illustrations and finished work.</p>
+        <span class="tile-arrow">→</span>
+      </a>
+
+      <a class="tile v3" href="about.html">
+        <h3>About</h3>
+        <p>Who I am and what I make.</p>
+        <span class="tile-arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
